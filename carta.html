@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070203">
+<title>Sushi Nights · Carta | Pub Neón × Alma Gastronomika</title>
+<meta name="description" content="Carta de Sushi Nights: la cocina de Alma Gastronomika en el Pub Neón. Entrantes, nigiris, makis, uramakis, futomaki, combo maki y postre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Potta+One&family=Shojumaru&family=Syne:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&family=Quicksand:wght@700&family=Zen+Kaku+Gothic+New:wght@500&display=swap">
+<style>
+:root{
+  --red:#FF3347; --seal:#D7263D; --ink:#F7F2F0; --muted:#CDC2C0; --faint:#958987;
+  --rule:rgba(255,255,255,.14); --blue:#3D6BFF;
+  --brush:'Potta One',sans-serif; --sign:'Shojumaru','Potta One',serif; --sans:'Syne','Zen Kaku Gothic New',system-ui,sans-serif; --serif:'Instrument Serif',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#070203;color:var(--ink);font-family:var(--sans);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid #FFD4D9;outline-offset:3px;border-radius:4px}
+
+/* Fondo fijo: calle de noche */
+.street{position:fixed;inset:0;z-index:-2;background:#070203 url("data:image/webp;base64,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") center top/cover no-repeat}
+.street::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 18%,rgba(255,51,71,.18),transparent 60%),linear-gradient(180deg,rgba(6,1,2,.05),rgba(6,1,2,.55))}
+
+/* ---------- INTRO ---------- */
+.intro{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:max(18px,env(safe-area-inset-top)) 20px 28px;position:relative;overflow:hidden}
+.topbar{width:100%;max-width:980px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1.5px solid rgba(255,255,255,.8);opacity:0;animation:fade .8s .1s forwards}
+.brand{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;white-space:nowrap}
+.brand svg{width:34px;height:34px;flex:none}
+.stage{flex:1;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(8px,1.8vh,18px);padding:0 0 4vh}
+.torii{height:auto;overflow:visible}
+.tube{fill:none;stroke:#FFD4D9;stroke-width:3.4;stroke-linejoin:round}
+.torii .solid{fill:rgba(20,4,8,.55)}
+.ring{fill:rgba(200,16,46,.28);stroke:#FFD4D9;stroke-width:2.6}
+.neon-red{filter:drop-shadow(0 0 3px var(--red)) drop-shadow(0 0 10px var(--red)) drop-shadow(0 0 26px rgba(255,51,71,.55))}
+.lightup{opacity:.12;animation:turnon 1.5s steps(1,end) forwards}
+.torii .ringg.lightup{animation-delay:3s}
+.torii .gate.lightup{animation-delay:3.3s}
+
+/* Cartel colgante */
+.hang{--gap:90px;position:relative;left:min(3vw,20px);width:min(84vw,520px);margin:clamp(70px,12vh,130px) 0 clamp(36px,7vw,70px)}
+.cable{position:absolute;bottom:100%;width:2px;margin-left:-1px;height:var(--gap);transform-origin:50% 0;
+  background:repeating-linear-gradient(180deg,#a9a9a9 0 3px,#5d5d5d 3px 5px);box-shadow:0 0 2px rgba(0,0,0,.8);animation:cablein 1.15s .25s cubic-bezier(.2,.9,.3,1.18) both}
+.cable.cl{left:14%}
+.cable.cr{left:86%;animation:cablein 1.15s .25s cubic-bezier(.2,.9,.3,1.18) both,recoil 1.8s 2.7s ease-out forwards}
+.bracket{position:absolute;top:calc(-1 * var(--gap) - 7px);width:26px;height:10px;margin-left:-13px;border-radius:3px;z-index:4;
+  background:linear-gradient(180deg,#d9d9d9,#7b7b7b 55%,#3e3e3e);box-shadow:0 2px 4px rgba(0,0,0,.7)}
+.bracket::before,.bracket::after{content:"";position:absolute;top:3px;width:4px;height:4px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#777 60%,#222)}
+.bracket::before{left:3px}.bracket::after{right:3px}
+.bracket.bl{left:14%}.bracket.br{left:86%}
+.lift{animation:lower 1.15s .25s cubic-bezier(.2,.9,.3,1.18) both}
+.hook{position:absolute;top:-17px;width:14px;height:14px;margin-left:-7px;border:2.5px solid #c8c8c8;border-radius:50%;z-index:2;box-shadow:0 0 2px rgba(0,0,0,.8),inset 0 0 1px #fff}
+.hook::after{content:"";position:absolute;left:50%;top:calc(100% + 1px);width:9px;height:9px;margin-left:-4.5px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#fafafa,#9a9a9a 45%,#3a3a3a 85%);box-shadow:0 1px 2px rgba(0,0,0,.7)}
+.hook.hl{left:14%}.hook.hr{left:86%}
+.board{position:relative;transform-origin:14% 0;border-radius:16px;background:rgba(14,3,6,.74);border:3px solid #FFD4D9;padding:clamp(14px,3vw,24px) clamp(10px,3vw,22px) clamp(18px,3.4vw,28px);
+  box-shadow:0 0 6px var(--red),0 0 18px rgba(255,51,71,.6),inset 0 0 16px rgba(255,51,71,.35),0 24px 50px rgba(0,0,0,.55);
+  animation:frameon 1.2s .9s steps(1,end) both,unhook 2.4s 2.7s cubic-bezier(.3,.7,.4,1) forwards}
+.board.settled{animation:sway 5.5s ease-in-out infinite;transform:rotate(10deg)}
+h1.sign{margin:0;font-weight:400;line-height:1;position:relative}
+h1.sign::before{content:"";position:absolute;inset:8% 4%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,51,71,.38),transparent);filter:blur(6px);opacity:0;animation:fade .6s 2.2s forwards;pointer-events:none}
+.sign-wrap{display:block;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 3px #FF8A98) drop-shadow(0 0 8px var(--red)) drop-shadow(0 0 18px var(--red)) drop-shadow(0 0 40px rgba(255,51,71,.85));animation:power 1s 2.7s steps(1,end)}
+.sign-body{display:block;font-family:var(--sign);font-size:clamp(46px,14.5vw,96px);text-align:center;letter-spacing:.03em;color:rgba(255,90,110,.32);-webkit-text-stroke:clamp(2.2px,.6vw,3.4px) #FFF5F6}
+.row{display:block;white-space:nowrap}
+.l{display:inline-block;opacity:.08;animation:turnon 1.2s steps(1,end) forwards}
+.l.on{animation:none;opacity:1}
+.l.on.glitch{animation:glitch .5s steps(1,end)}
+.l.dim{animation:none;opacity:.12}
+.sparks{position:absolute;top:-8px;left:86%;width:0;height:0;z-index:3;pointer-events:none}
+.spk-host{position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none;z-index:5}
+.spk{position:absolute;left:-1.5px;top:-1.5px;width:3px;height:3px;border-radius:50%;background:#FFF1C2;box-shadow:0 0 5px #FFB347,0 0 10px #FF6A2B;animation:spark .8s cubic-bezier(.2,.6,.4,1) forwards}
+.spk.fl{width:22px;height:22px;left:-11px;top:-11px;background:radial-gradient(#fff,rgba(255,200,120,.5) 35%,transparent 70%);box-shadow:none;animation:flash .3s ease-out forwards;--dx:0px;--dy:0px}
+.sparks i{position:absolute;left:-2px;top:-2px;width:4px;height:4px;border-radius:50%;background:#FFF1C2;box-shadow:0 0 6px #FFB347,0 0 12px #FF6A2B;opacity:0;animation:spark .9s 2.7s cubic-bezier(.2,.6,.4,1) forwards}
+.flash{position:absolute;top:-38px;left:calc(86% - 30px);width:60px;height:60px;border-radius:50%;background:radial-gradient(#fff,rgba(255,200,120,.6) 30%,transparent 70%);opacity:0;animation:flash .35s 2.7s ease-out}
+.date{margin:0;font-weight:700;font-size:15px;letter-spacing:.5px;color:#E3EAFF;text-shadow:0 0 6px var(--blue),0 0 14px rgba(61,107,255,.7);opacity:0;animation:turnon 1s 3.4s steps(1,end) forwards}
+.torii{width:min(40vw,180px)}
+.torii-row{display:flex;align-items:center;justify-content:center;gap:clamp(18px,7vw,48px)}
+@keyframes lower{from{transform:translateY(calc(-1 * var(--gap) - 100% - 30px))}to{transform:none}}
+@keyframes cablein{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes frameon{0%{border-color:rgba(255,212,217,.15);box-shadow:none}10%{border-color:#FFD4D9}14%{border-color:rgba(255,212,217,.15);box-shadow:none}30%,100%{border-color:#FFD4D9}}
+@keyframes unhook{0%{transform:rotate(0)}16%{transform:rotate(15deg)}34%{transform:rotate(6deg)}52%{transform:rotate(12deg)}70%{transform:rotate(8.5deg)}85%{transform:rotate(10.6deg)}100%{transform:rotate(10deg)}}
+@keyframes sway{0%,100%{transform:rotate(10deg)}50%{transform:rotate(11.2deg)}}
+@keyframes recoil{0%{transform:scaleY(1) rotate(0)}15%{transform:scaleY(.78) rotate(-5deg)}40%{transform:scaleY(.84) rotate(3.5deg)}65%{transform:scaleY(.81) rotate(-1.8deg)}82%{transform:scaleY(.83) rotate(.8deg)}100%{transform:scaleY(.82) rotate(0)}}
+@keyframes spark{0%{opacity:1;transform:translate(0,0)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.3)}}
+@keyframes flash{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
+@keyframes power{0%{opacity:1}6%{opacity:.08}22%{opacity:.08}26%{opacity:1}31%{opacity:.25}44%{opacity:1}49%{opacity:.4}58%,100%{opacity:1}}
+.sub{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(19px,5.2vw,26px);color:#EBDCDC;text-align:center;opacity:0;animation:fade 1s 3.2s forwards}
+.cta{margin-top:6px;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border:2px solid #FFD4D9;border-radius:999px;color:#FFF6F6;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.5px;
+  box-shadow:0 0 8px var(--red),0 0 22px rgba(255,51,71,.5),inset 0 0 10px rgba(255,51,71,.35);background:rgba(20,2,6,.35);opacity:0;animation:turnon 1s 3.8s steps(1,end) forwards}
+.cta svg{width:16px;height:16px}
+.sushi-tag{writing-mode:vertical-rl;font-family:var(--brush);font-size:26px;color:#E3EAFF;padding:8px 5px;border:2px solid #DCE5FF;border-radius:3px;
+  text-shadow:0 0 5px var(--blue),0 0 14px var(--blue);box-shadow:0 0 6px var(--blue),0 0 16px rgba(61,107,255,.5);opacity:.12;animation:turnon 1.3s 3.1s steps(1,end) forwards}
+.night-tag{writing-mode:vertical-rl;font-family:var(--brush);font-size:26px;color:#E3EAFF;padding:8px 5px;border:2px solid #DCE5FF;border-radius:3px;
+  text-shadow:0 0 5px var(--blue),0 0 14px var(--blue);box-shadow:0 0 6px var(--blue),0 0 16px rgba(61,107,255,.5);opacity:.12;animation:turnon 1.3s 3s steps(1,end) forwards}
+
+@keyframes turnon{0%{opacity:.12}8%{opacity:1}12%{opacity:.15}22%{opacity:1}26%{opacity:.2}40%{opacity:1}43%{opacity:.35}55%,100%{opacity:1}}
+@keyframes glitch{0%{opacity:1}15%{opacity:.15}30%{opacity:1}45%{opacity:.3}60%,100%{opacity:1}}
+@keyframes fade{to{opacity:1}}
+@keyframes tremble{0%,100%{transform:translate(0,0)}25%{transform:translate(1px,-1px) rotate(1deg)}50%{transform:translate(-1px,1px) rotate(-1deg)}75%{transform:translate(1px,0) rotate(2deg)}}
+@keyframes fall{0%{transform:rotate(0)}100%{transform:rotate(22deg)}}
+
+/* ---------- NAV ---------- */
+.nav{position:sticky;top:0;z-index:5;background:rgba(10,3,5,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.nav ul{list-style:none;margin:0 auto;max-width:980px;padding:10px 14px;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav a{scroll-snap-align:start;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 6px;border-radius:999px;text-decoration:none;white-space:nowrap;font-size:14px;font-weight:600;color:var(--muted);border:1px solid transparent}
+.nav a.active{color:var(--ink);border-color:rgba(255,212,217,.6);box-shadow:0 0 10px rgba(255,51,71,.35)}
+.seal{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:32px;height:32px;padding:0 4px;border-radius:4px;background:var(--seal);color:#FFF6F0;font-family:var(--brush);font-size:15px;box-shadow:0 0 8px rgba(255,51,71,.5)}
+.seal.s3{font-size:12px}
+.nav .seal{min-width:30px;height:30px;font-size:13px}
+.nav .seal.s3{font-size:10.5px}
+
+/* ---------- CARTA ---------- */
+main{background:rgba(6,1,2,.8)}
+.menu{max-width:980px;margin:0 auto;padding:28px 20px 10px;display:grid;gap:34px}
+.menu section{scroll-margin-top:76px}
+.sec-head{display:flex;align-items:center;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--rule);margin-bottom:16px}
+.sec-head h2{margin:0;font-size:clamp(20px,5.6vw,24px);font-weight:800;flex:1;line-height:1.1}
+.sec-head .note{font-size:13px;color:var(--muted)}
+.sec-head .seal{opacity:.15}
+section.lit .sec-head .seal{animation:turnon 1.1s steps(1,end) forwards}
+section.lit .sec-head .seal.on{animation:none;opacity:1}
+section.lit .sec-head .seal.on.glitch{animation:glitch .45s steps(1,end)}
+.dish{padding:10px 0}
+.dish + .dish{border-top:1px dashed rgba(255,255,255,.07)}
+.dish-top{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.dish h3{margin:0;font-size:17px;font-weight:700;line-height:1.25}
+.price{font-size:17px;font-weight:700;white-space:nowrap}
+.dish p{margin:5px 0 0;font-size:14.5px;line-height:1.55;color:var(--muted)}
+.unit{color:var(--ink);font-weight:600}
+.alg{font-size:12px;color:var(--faint);white-space:nowrap}
+
+/* ---------- INFO ---------- */
+.info{max-width:980px;margin:0 auto;padding:18px 20px 8px}
+.info-card{border:1.5px solid rgba(255,212,217,.55);border-radius:14px;padding:22px 20px;box-shadow:0 0 14px rgba(255,51,71,.25),inset 0 0 18px rgba(255,51,71,.08);display:grid;gap:18px}
+.info-card h2{margin:0;font-family:var(--brush);font-weight:400;font-size:28px;color:#FFF6F6;text-shadow:0 0 6px var(--red),0 0 16px rgba(255,51,71,.6)}
+.info-grid{display:grid;gap:16px}
+.info-item h3{margin:0 0 4px;font-size:13px;font-weight:600;color:var(--muted)}
+.info-item p{margin:0;font-size:16px;line-height:1.5}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font-weight:600;font-size:14.5px}
+.btn.primary{border-color:#FFD4D9;box-shadow:0 0 8px rgba(255,51,71,.55);background:rgba(215,38,61,.25)}
+.btn svg{width:18px;height:18px}
+
+footer{max-width:980px;margin:0 auto;padding:26px 20px calc(30px + env(safe-area-inset-bottom));text-align:center;font-size:12.5px;line-height:1.6;color:var(--faint)}
+footer p{margin:0 0 6px}
+.footer-logos{display:flex;justify-content:center;align-items:center;gap:14px;margin-bottom:14px}
+.footer-logos svg{width:44px;height:44px}
+
+@media (min-width:760px){
+  .menu{display:block;columns:2;column-gap:56px}
+  .menu section{break-inside:avoid;margin-bottom:40px}
+  .info-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .brand{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important}
+  .l,.lightup,.sushi-tag,.lift,.cable,.sec-head .seal,.cta,.sub,.topbar,.night-tag,.date{opacity:1 !important}
+  .board{transform:rotate(10deg)}
+  .cable.cr{transform:scaleY(.82)}
+  .sparks,.flash{display:none}
+  h1.sign::before{opacity:1}
+}
+</style>
+</head>
+<body>
+<div class="street" aria-hidden="true"></div>
+
+<header class="intro">
+  <div class="topbar">
+    <span class="brand"><svg viewBox="0 0 1254 1254"  aria-hidden="true" style="display:block;overflow:visible">
+<circle cx="627" cy="627" r="508" fill="#050507" stroke="none"></circle>
+<circle cx="627" cy="627" r="508" fill="none" stroke="#FFFFFF" stroke-width="22" style="filter: drop-shadow(0 0 10px #ffffff) drop-shadow(0 0 26px rgba(255,255,255,.7))"></circle>
+<g stroke="#29C6FF" stroke-width="16" stroke-linecap="round" style="filter: drop-shadow(0 0 8px #29C6FF) drop-shadow(0 0 22px #1E9BFF)">
+<line x1="627" y1="182" x2="627" y2="298"></line>
+<line x1="627" y1="872" x2="627" y2="986"></line>
+<line x1="182" y1="577" x2="298" y2="577"></line>
+<line x1="958" y1="577" x2="1072" y2="577"></line>
+</g>
+<text x="627" y="530" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="300" letter-spacing="6" fill="none" stroke="#29C6FF" stroke-width="13" stroke-linejoin="round" style="filter: drop-shadow(0 0 8px #29C6FF) drop-shadow(0 0 22px #1E9BFF)">PUB</text>
+<text x="612" y="842" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="300" letter-spacing="6" fill="none" stroke="#FF34C2" stroke-width="13" stroke-linejoin="round" style="filter: drop-shadow(0 0 8px #FF34C2) drop-shadow(0 0 22px #E0109F)">NEÓN</text>
+<g transform="rotate(-12 1000 880)" style="filter: drop-shadow(0 0 6px rgba(255,255,255,.8))">
+<text x="1000" y="890" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-style="italic" font-size="84" fill="#FFFFFF">HM</text>
+<line x1="955" y1="912" x2="1050" y2="912" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"></line>
+</g>
+</svg>Pub Neón</span>
+    <span class="brand">Alma Gastronomika<svg viewBox="96 70 430 430"  aria-hidden="true" style="display:block">
+<circle cx="311" cy="285" r="204" fill="none" stroke="#D9814F" stroke-width="7"></circle>
+<polygon points="304,172 313,177 197,385 176,373" fill="#F3EADB"></polygon>
+<line x1="242" y1="296" x2="352" y2="296" stroke="#F3EADB" stroke-width="7"></line>
+<g fill="none" stroke="#F3EADB" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<line x1="352" y1="232" x2="352" y2="376"></line>
+<path d="M336 193 V218 Q336 233 352 233 Q368 233 368 218 V193"></path>
+<line x1="352" y1="193" x2="352" y2="233"></line>
+</g>
+</svg></span>
+  </div>
+  <div class="stage">
+    <div class="hang">
+      <span class="bracket bl" aria-hidden="true"><span class="spk-host"></span></span><span class="bracket br" aria-hidden="true"></span>
+      <span class="cable cl" aria-hidden="true"></span><span class="cable cr" aria-hidden="true"></span>
+      <div class="lift">
+        <div class="board">
+          <span class="hook hl" aria-hidden="true"><span class="spk-host"></span></span><span class="hook hr" aria-hidden="true"></span>
+          <h1 class="sign" aria-label="Sushi Nights"><span class="sign-wrap" aria-hidden="true"><span class="sign-body"><span class="row"><span class="l">S</span><span class="l">U</span><span class="l">S</span><span class="l">H</span><span class="l">I</span></span><span class="row"><span class="l">N</span><span class="l">I</span><span class="l">G</span><span class="l">H</span><span class="l">T</span><span class="l">S</span></span></span></span></h1>
+        </div>
+      </div>
+      <span class="flash" aria-hidden="true"></span>
+      <span class="sparks" aria-hidden="true"></span>
+    </div>
+    <div class="torii-row">
+    <div class="night-tag" aria-hidden="true">夜</div>
+    <svg class="torii" viewBox="0 0 300 230" aria-hidden="true">
+      <g class="neon-red ringg lightup"><circle class="ring" cx="150" cy="112" r="104"></circle></g>
+      <g class="neon-red gate lightup" transform="translate(45 40) scale(1.05)">
+        <g class="tube solid">
+          <rect x="46" y="43" width="12" height="104"></rect><rect x="142" y="43" width="12" height="104"></rect>
+          <rect x="30" y="58" width="140" height="10"></rect><rect x="94" y="43" width="12" height="15"></rect>
+          <rect x="24" y="34" width="152" height="9"></rect><path d="M4 14 Q100 30 196 14 L192 27 Q100 40 8 27 Z"></path>
+        </g>
+      </g>
+    </svg>
+    <div class="sushi-tag" aria-hidden="true">寿司</div>
+    </div>
+    <p class="sub">La cocina de Alma Gastronomika en el Pub Neón</p>
+    <p class="date">Sábado 5 de diciembre</p>
+    <a class="cta" href="#carta">Ver la carta
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+  </div>
+</header>
+
+<main id="carta">
+  <nav class="nav" aria-label="Secciones de la carta">
+    <ul>
+      <li><a href="#entrantes"><span class="seal" aria-hidden="true">前菜</span>Entrantes</a></li>
+      <li><a href="#nigiris"><span class="seal" aria-hidden="true">握り</span>Nigiris</a></li>
+      <li><a href="#makis"><span class="seal" aria-hidden="true">巻物</span>Makis</a></li>
+      <li><a href="#uramakis"><span class="seal s3" aria-hidden="true">裏巻き</span>Uramakis</a></li>
+      <li><a href="#futomaki"><span class="seal s3" aria-hidden="true">太巻き</span>Futomaki</a></li>
+      <li><a href="#combo"><span class="seal s3" aria-hidden="true">セット</span>Combo maki</a></li>
+      <li><a href="#postre"><span class="seal" aria-hidden="true">甘味</span>Postre</a></li>
+    </ul>
+  </nav>
+  <div class="menu">
+    <section id="entrantes" aria-labelledby="entrantes-t">
+      <div class="sec-head"><span class="seal" aria-hidden="true">前菜</span><h2 id="entrantes-t">Entrantes</h2></div>
+      <div class="dish"><div class="dish-top"><h3>Bao de tartar de atún rojo</h3><span class="price">7,50 €</span></div>
+        <p><span class="unit">Precio por unidad.</span> Marinado con kimchi y soja, mayo kimchi y huevas tobiko. Cebolla crujiente y cebollino. <span class="alg" aria-label="Alérgenos 1, 2, 3, 4, 6">1·2·3·4·6</span></p></div>
+      <div class="dish"><div class="dish-top"><h3>Pollo karaage</h3><span class="price">8 €</span></div>
+        <p><span class="unit">Ración para 4 personas.</span> Con mayo sweet chili. <span class="alg" aria-label="Alérgenos 1, 3, 6">1·3·6</span></p></div>
+      <div class="dish"><div class="dish-top"><h3>Gyozas de langostino</h3><span class="price">8 €</span></div>
+        <p><span class="unit">4 unidades.</span> Con mayo teriyaki flambeada. <span class="alg" aria-label="Alérgenos 1, 2, 3, 6, 11">1·2·3·6·11</span></p></div>
+    </section>
+    <section id="nigiris" aria-labelledby="nigiris-t">
+      <div class="sec-head"><span class="seal" aria-hidden="true">握り</span><h2 id="nigiris-t">Nigiris</h2><span class="note">2 piezas</span></div>
+      <div class="dish"><div class="dish-top"><h3>Nigiri de atún</h3><span class="price">4 €</span></div>
+        <p>Con salsa de foie y sal Maldon. <span class="alg" aria-label="Alérgenos 4, 6">4·6</span></p></div>
+      <div class="dish"><div class="dish-top"><h3>Nigiri de pez mantequilla</h3><span class="price">3 €</span></div>
+        <p>Con trufa. <span class="alg" aria-label="Alérgenos 4">4</span></p></div>
+      <div class="dish"><div class="dish-top"><h3>Nigiri de salmón</h3><span class="price">3,50 €</span></div>
+        <p>Con mayo spicy y cebollino. <span class="alg" aria-label="Alérgenos 3, 4">3·4</span></p></div>
+    </section>
+    <section id="makis" aria-labelledby="makis-t">
+      <div class="sec-head"><span class="seal" aria-hidden="true">巻物</span><h2 id="makis-t">Makis</h2><span class="note">8 piezas</span></div>
+      <div class="dish"><div class="dish-top"><h3>Maki de mango</h3><span class="price">7 €</span></div>
+        <p>Con huevas tobiko. <span class="alg" aria-label="Alérgenos 4">4</span></p></div>
+      <div class="dish"><div class="dish-top"><h3>Maki de pepino y yuzu</h3><span class="price">8 €</span></div>
+        <p>Con tartar de salmón marinado e ito togarashi. <span class="alg" aria-label="Alérgenos 4, 6">4·6</span></p></div>
+    </section>
+    <section id="uramakis" aria-labelledby="uramakis-t">
+      <div class="sec-head"><span class="seal s3" aria-hidden="true">裏巻き</span><h2 id="uramakis-t">Uramakis</h2><span class="note">8 piezas</span></div>
+      <div class="dish"><div class="dish-top"><h3>Uramaki Tuna</h3><span class="price">11,50 €</span></div>
+        <p>Uramaki de atún rojo relleno de langostinos en tempura, queso crema y aguacate. Coronado con atún rojo, salsa de foie, cebollino y cebolla crispy. <span class="alg" aria-label="Alérgenos 1, 2, 3, 4, 6, 7, 11">1·2·3·4·6·7·11</span></p></div>
+      <div class="dish"><div class="dish-top"><h3>Uramaki Salmón</h3><span class="price">10 €</span></div>
+        <p>Relleno de surimi, aguacate y queso crema spicy. Coronado con salmón, mayo spicy flambeada y cebollino. <span class="alg" aria-label="Alérgenos 1, 2, 3, 4, 7, 11">1·2·3·4·7·11</span></p></div>
+      <div class="dish"><div class="dish-top"><h3>Uramaki Unagi</h3><span class="price">12,50 €</span></div>
+        <p>Relleno de cangrejo, queso crema y mango. Coronado con anguila ahumada, kabayaki flambeado y sésamo rosa. <span class="alg" aria-label="Alérgenos 1, 2, 4, 6, 7, 11">1·2·4·6·7·11</span></p></div>
+    </section>
+    <section id="futomaki" aria-labelledby="futomaki-t">
+      <div class="sec-head"><span class="seal s3" aria-hidden="true">太巻き</span><h2 id="futomaki-t">Futomaki</h2><span class="note">8 piezas</span></div>
+      <div class="dish"><div class="dish-top"><h3>Futomaki tempurizado</h3><span class="price">14 €</span></div>
+        <p>En tempura japonesa, relleno de pepino, queso crema y aguacate. Coronado con ensalada dinamita de alga wakame y crustáceos. <span class="alg" aria-label="Alérgenos 1, 2, 3, 4, 6, 7, 11">1·2·3·4·6·7·11</span></p></div>
+    </section>
+    <section id="combo" aria-labelledby="combo-t">
+      <div class="sec-head"><span class="seal s3" aria-hidden="true">セット</span><h2 id="combo-t">Combo maki</h2><span class="note">20 piezas</span></div>
+      <div class="dish"><div class="dish-top"><h3>Selección Alma</h3><span class="price">24,50 €</span></div>
+        <p>4 Uramaki Tuna, 4 Uramaki Salmón, 4 Uramaki Unagi, 4 Maki de mango y 4 Maki de pepino y yuzu. Para compartir. <span class="alg" aria-label="Alérgenos 1, 2, 3, 4, 6, 7, 11">1·2·3·4·6·7·11</span></p></div>
+    </section>
+    <section id="postre" aria-labelledby="postre-t">
+      <div class="sec-head"><span class="seal" aria-hidden="true">甘味</span><h2 id="postre-t">Postre</h2></div>
+      <div class="dish"><div class="dish-top"><h3>Tarta de queso</h3><span class="price">4,50 €</span></div>
+        <p>Con helado de capuchino y galleta Lotus. <span class="alg" aria-label="Alérgenos 1, 3, 6, 7">1·3·6·7</span></p></div>
+    </section>
+  </div>
+
+  <!-- ===== INFO DEL LOCAL ===== -->
+  <section class="info" id="info" aria-labelledby="info-title">
+    <div class="info-card">
+      <h2 id="info-title">Pub Neón</h2>
+      <div class="info-grid">
+        <div class="info-item"><h3>Fecha</h3><p>Sábado 5 de diciembre</p></div>
+        <div class="info-item"><h3>Dónde</h3><p>Pub Neón<br>Avenida Marqués de Rozalejo<br>Dolores de Pacheco</p></div>
+        <div class="info-item"><h3>Reservas</h3><p><a href="tel:+34622802029">622 80 20 29</a></p></div>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="tel:+34622802029"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>Reservar</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Pub+Ne%C3%B3n+Avenida+Marqu%C3%A9s+de+Rozalejo+Dolores+de+Pacheco" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>Cómo llegar</a>
+        <a class="btn" href="https://www.instagram.com/pubneon2026/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>Pub Neón</a>
+        <a class="btn" href="https://www.instagram.com/almagastronomika/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>Alma Gastronomika</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logos" aria-hidden="true"><svg viewBox="0 0 1254 1254"  aria-hidden="true" style="display:block;overflow:visible">
+<circle cx="627" cy="627" r="508" fill="#050507" stroke="none"></circle>
+<circle cx="627" cy="627" r="508" fill="none" stroke="#FFFFFF" stroke-width="22" style="filter: drop-shadow(0 0 10px #ffffff) drop-shadow(0 0 26px rgba(255,255,255,.7))"></circle>
+<g stroke="#29C6FF" stroke-width="16" stroke-linecap="round" style="filter: drop-shadow(0 0 8px #29C6FF) drop-shadow(0 0 22px #1E9BFF)">
+<line x1="627" y1="182" x2="627" y2="298"></line>
+<line x1="627" y1="872" x2="627" y2="986"></line>
+<line x1="182" y1="577" x2="298" y2="577"></line>
+<line x1="958" y1="577" x2="1072" y2="577"></line>
+</g>
+<text x="627" y="530" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="300" letter-spacing="6" fill="none" stroke="#29C6FF" stroke-width="13" stroke-linejoin="round" style="filter: drop-shadow(0 0 8px #29C6FF) drop-shadow(0 0 22px #1E9BFF)">PUB</text>
+<text x="612" y="842" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="300" letter-spacing="6" fill="none" stroke="#FF34C2" stroke-width="13" stroke-linejoin="round" style="filter: drop-shadow(0 0 8px #FF34C2) drop-shadow(0 0 22px #E0109F)">NEÓN</text>
+<g transform="rotate(-12 1000 880)" style="filter: drop-shadow(0 0 6px rgba(255,255,255,.8))">
+<text x="1000" y="890" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-style="italic" font-size="84" fill="#FFFFFF">HM</text>
+<line x1="955" y1="912" x2="1050" y2="912" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"></line>
+</g>
+</svg><svg viewBox="96 70 430 430"  aria-hidden="true" style="display:block">
+<circle cx="311" cy="285" r="204" fill="none" stroke="#D9814F" stroke-width="7"></circle>
+<polygon points="304,172 313,177 197,385 176,373" fill="#F3EADB"></polygon>
+<line x1="242" y1="296" x2="352" y2="296" stroke="#F3EADB" stroke-width="7"></line>
+<g fill="none" stroke="#F3EADB" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<line x1="352" y1="232" x2="352" y2="376"></line>
+<path d="M336 193 V218 Q336 233 352 233 Q368 233 368 218 V193"></path>
+<line x1="352" y1="193" x2="352" y2="233"></line>
+</g>
+</svg></div>
+    <p>Alérgenos: 1 Gluten · 2 Crustáceos · 3 Huevo · 4 Pescado · 6 Soja · 7 Lácteos · 11 Sésamo</p>
+    <p>La salsa de soja de acompañamiento contiene 1 y 6. Información orientativa: consulte al personal. IVA incluido.</p>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Encendido letra a letra con retrasos irregulares
+  var hang = document.querySelector('.hang'), bar = document.querySelector('.topbar');
+  function fitGap(){ if (!hang || !bar) return; var g = hang.getBoundingClientRect().top - bar.getBoundingClientRect().bottom; hang.style.setProperty('--gap', Math.max(30, Math.round(g)) + 'px'); }
+  fitGap(); window.addEventListener('resize', fitGap); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitGap);
+  var letters = [].slice.call(document.querySelectorAll('.l'));
+  letters.forEach(function(el, i){ el.style.animationDelay = (1.25 + i * 0.08 + Math.random() * 0.22).toFixed(2) + 's'; });
+  // Chispas al soltarse el gancho derecho
+  var sp = document.querySelector('.sparks');
+  if (sp && !reduce) for (var k = 0; k < 16; k++) {
+    var i = document.createElement('i'), ang = Math.random() * Math.PI - Math.PI * 0.1, d = 30 + Math.random() * 70;
+    i.style.setProperty('--dx', (Math.cos(ang) * d * (Math.random() < .5 ? -1 : 1)).toFixed(0) + 'px');
+    i.style.setProperty('--dy', (Math.sin(ang) * d * 0.6 + 40 + Math.random() * 60).toFixed(0) + 'px');
+    i.style.animationDelay = (2.7 + Math.random() * 0.12).toFixed(2) + 's';
+    sp.appendChild(i);
+  }
+  // Tras el tirón, una letra se queda apagada un rato y vuelve
+  if (!reduce && letters[7]) {
+    setTimeout(function(){ letters[7].classList.add('dim'); }, 3500);
+    setTimeout(function(){ letters[7].classList.remove('dim'); letters[7].classList.add('on','glitch'); setTimeout(function(){ letters[7].classList.remove('glitch'); }, 520); }, 5600);
+  }
+  // Secciones: el sello se enciende al aparecer + pestaña activa
+  var secs = [].slice.call(document.querySelectorAll('.menu section'));
+  var links = {};
+  [].slice.call(document.querySelectorAll('.nav a')).forEach(function(a){ links[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('lit'); } }); }, {threshold: .25});
+    secs.forEach(function(s){ io.observe(s); });
+    var cur = null;
+    var spy = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (e.isIntersecting) {
+          if (cur) cur.classList.remove('active');
+          cur = links[e.target.id];
+          if (cur) { cur.classList.add('active'); cur.scrollIntoView({block:'nearest', inline:'center', behavior: reduce ? 'auto' : 'smooth'}); }
+        }
+      });
+    }, {rootMargin: '-40% 0px -55% 0px'});
+    secs.forEach(function(s){ spy.observe(s); });
+  } else { secs.forEach(function(s){ s.classList.add('lit'); }); }
+  document.addEventListener('animationend', function(e){
+    var el = e.target;
+    if (e.animationName === 'turnon' && (el.classList.contains('seal') || el.classList.contains('l'))) el.classList.add('on');
+    if (e.animationName === 'unhook') el.classList.add('settled');
+  });
+  if (reduce) return;
+  // Parpadeos ocasionales (equilibrado): una letra o un sello cada pocos segundos
+  function glitch(){
+    var pool = [].slice.call(document.querySelectorAll('.l.on:not(.dim), section.lit .sec-head .seal.on'));
+    var el = pool[Math.floor(Math.random() * pool.length)];
+    if (el && !document.hidden) {
+      el.classList.remove('glitch'); void el.offsetWidth; el.classList.add('glitch');
+      setTimeout(function(){ el.classList.remove('glitch'); }, 500);
+    }
+    setTimeout(glitch, 2500 + Math.random() * 3500);
+  }
+  setTimeout(glitch, 6500);
+  // Chispas leves en los anclajes
+  var hosts = [].slice.call(document.querySelectorAll('.spk-host'));
+  function burst(){
+    var h = hosts[Math.floor(Math.random() * hosts.length)];
+    if (h && !document.hidden) {
+      var n = 2 + Math.floor(Math.random() * 4), f = document.createElement('i'); f.className = 'spk fl'; h.appendChild(f);
+      for (var k = 0; k < n; k++) {
+        var i = document.createElement('i'); i.className = 'spk';
+        i.style.setProperty('--dx', (Math.random() * 36 - 18).toFixed(0) + 'px');
+        i.style.setProperty('--dy', (18 + Math.random() * 38).toFixed(0) + 'px');
+        i.style.animationDelay = (Math.random() * .12).toFixed(2) + 's';
+        h.appendChild(i);
+      }
+      setTimeout(function(){ while (h.firstChild) h.removeChild(h.firstChild); }, 1300);
+    }
+    setTimeout(burst, 2200 + Math.random() * 4200);
+  }
+  setTimeout(burst, 5000);
+})();
+</script>
+</body>
+</html>
