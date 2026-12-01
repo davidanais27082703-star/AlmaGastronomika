@@ -230,7 +230,7 @@
     text-align:center; font-family:'Space Mono',monospace; font-size:0.72rem; letter-spacing:0.04em;
     color:var(--copper-700); margin-top:24px;
   }
-  .event-cta{ text-align:center; margin-top:22px; }
+  .event-cta{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:22px; }
 
   /* ---------- GALERIA ---------- */
   .gallery-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
@@ -448,33 +448,25 @@
     <p class="eyebrow" style="justify-content:center"><span class="num">IV —</span> Próximo evento</p>
     <div class="event-card reveal">
       <div class="event-head">
-        <span class="tag">Experiencia Alma Gastronomika</span>
-        <h3>El Atún Rojo</h3>
-        <p class="subtitle">Despiece · Almadraba · Menú degustación</p>
-        <p class="event-intro">Un recorrido completo por el atún rojo: su despiece, la pesca de almadraba frente a la pesca convencional, y un menú pensado para descubrir todas sus texturas.</p>
+        <span class="tag">Alma Gastronomika × Pub Neón</span>
+        <h3>Sushi Nights</h3>
+        <p class="subtitle">Sábado 5 de diciembre · Pub Neón</p>
+        <p class="event-intro">Una noche dedicada al sushi: la cocina de Alma Gastronomika en el Pub Neón, con nigiris, makis, uramakis y platos para compartir.</p>
       </div>
 
       <div class="menu-course">
-        <h4>Entrantes</h4>
-        <div class="menu-item"><span class="dish">Niguiris de atún rojo</span><span class="leader"></span><span class="detail">foie y teriyaki, dos texturas</span></div>
-        <div class="menu-item"><span class="dish">Ensalada de atún rojo</span><span class="leader"></span><span class="detail">chutney de mango</span></div>
-        <div class="menu-item"><span class="dish">Tartar de atún rojo marinado</span><span class="leader"></span><span class="detail">sobre brioche ligeramente tostado</span></div>
-        <div class="menu-item"><span class="dish">Tataki de tarantelo</span><span class="leader"></span><span class="detail">salsa japonesa y alga wakame</span></div>
+        <h4>Algunos platos de la carta</h4>
+        <div class="menu-item"><span class="dish">Bao de tartar de atún rojo</span><span class="leader"></span><span class="detail">kimchi, mayo kimchi y huevas tobiko</span></div>
+        <div class="menu-item"><span class="dish">Nigiri de atún</span><span class="leader"></span><span class="detail">salsa de foie y sal Maldon</span></div>
+        <div class="menu-item"><span class="dish">Uramaki Unagi</span><span class="leader"></span><span class="detail">anguila ahumada, kabayaki flambeado y sésamo rosa</span></div>
+        <div class="menu-item"><span class="dish">Futomaki tempurizado</span><span class="leader"></span><span class="detail">ensalada dinamita de alga wakame y crustáceos</span></div>
+        <div class="menu-item"><span class="dish">Selección Alma</span><span class="leader"></span><span class="detail">combo de 20 piezas para compartir</span></div>
       </div>
 
-      <div class="menu-course">
-        <h4>Plato final</h4>
-        <div class="menu-item"><span class="dish">Parpatana asada</span><span class="leader"></span><span class="detail">parmentier de boniato y caramelo japonés</span></div>
-      </div>
-
-      <div class="menu-course">
-        <h4>Postre</h4>
-        <div class="menu-item"><span class="dish">Sorbete de cítricos</span><span class="leader"></span><span class="detail"></span></div>
-      </div>
-
-      <p class="event-note">Fecha por confirmar · Plazas limitadas</p>
+      <p class="event-note">Pub Neón · Avenida Marqués de Rozalejo, Dolores de Pacheco · Reservas: 622 80 20 29</p>
       <div class="event-cta">
-        <a href="#contacto" class="btn btn-solid" id="reservarEvento">Quiero reservar mi plaza</a>
+        <a href="carta.html" class="btn btn-solid">Ver la carta completa</a>
+        <a href="tel:+34622802029" class="btn btn-outline">Reservar mesa</a>
       </div>
     </div>
   </div>
@@ -624,13 +616,6 @@
     if(e.key === 'ArrowLeft') openLightbox((current - 1 + sources.length) % sources.length);
   });
 
-  // event CTA prefills contact message
-  document.getElementById('reservarEvento').addEventListener('click', function(){
-    var msg = document.getElementById('mensaje');
-    if(msg && !msg.value){
-      msg.value = 'Hola, me gustaría reservar plaza para el evento "El Atún Rojo".';
-    }
-  });
 
   // contact form -> mailto
   document.getElementById('contactForm').addEventListener('submit', function(e){
